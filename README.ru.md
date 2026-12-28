@@ -3,7 +3,7 @@
 </div>
 
 <div align="left">
-  ⬅️ Назад к <a href="https://github.com/devops-uz-support/devops-uz-support/blob/main/README.ru.md#track-a"><b>DevOps-портфолио</b></a> &nbsp;·&nbsp; <b>Тег:</b> cloud &nbsp;·&nbsp; <a href="https://github.com/devops-uz-support/terraform-aws-iac/blob/main/README.ru.md"><b>terraform-aws-iac</b></a> &nbsp;·&nbsp; <a href="https://github.com/devops-uz-support/cloudflare-zero-trust-edge/blob/main/README.ru.md"><b>cloudflare-zero-trust-edge</b></a>
+  ⬅️ Назад к <a href="https://github.com/nzhukov-ops/nzhukov-ops/blob/main/README.ru.md#track-a"><b>DevOps-портфолио</b></a> &nbsp;·&nbsp; <b>Тег:</b> cloud &nbsp;·&nbsp; <a href="https://github.com/nzhukov-ops/terraform-aws-iac/blob/main/README.ru.md"><b>terraform-aws-iac</b></a> &nbsp;·&nbsp; <a href="https://github.com/nzhukov-ops/cloudflare-zero-trust-edge/blob/main/README.ru.md"><b>cloudflare-zero-trust-edge</b></a>
 </div>
 
 <div align="center">
@@ -22,7 +22,7 @@
 [![Keys](https://img.shields.io/badge/СТАТИЧНЫЕ%20КЛЮЧИ-0-0EA5E9?style=for-the-badge)](#security)
 
 <p>
-  <a href="https://github.com/devops-uz-support/aws-eks-platform/actions/workflows/ci.yml"><img src="https://github.com/devops-uz-support/aws-eks-platform/actions/workflows/ci.yml/badge.svg" alt="Manifest &amp; IAM Validation" /></a>
+  <a href="https://github.com/nzhukov-ops/aws-eks-platform/actions/workflows/ci.yml"><img src="https://github.com/nzhukov-ops/aws-eks-platform/actions/workflows/ci.yml/badge.svg" alt="Manifest &amp; IAM Validation" /></a>
   &nbsp;·&nbsp;
   <img src="https://img.shields.io/badge/CHECKS-YAMLLINT%20%7C%20KUBECONFORM%20%7C%20JQ-10B981?style=flat-square" alt="Проверки: yamllint, kubeconform, jq" />
 </p>
@@ -40,7 +40,7 @@
 <p>
   <a href="#deploy"><img src="https://img.shields.io/badge/%F0%9F%9A%80%20БЫСТРЫЙ%20СТАРТ-0066FF?style=for-the-badge" alt="Быстрый старт" /></a>
   <a href="finops/cost-optimization-guide.ru.md"><img src="https://img.shields.io/badge/ГАЙД%20FINOPS-181717?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="Гайд FinOps" /></a>
-  <a href="https://github.com/devops-uz-support/devops-uz-support/blob/main/README.ru.md#projects"><img src="https://img.shields.io/badge/%E2%AC%85%20ВСЕ%20РЕПО-10B981?style=for-the-badge" alt="Все репо" /></a>
+  <a href="https://github.com/nzhukov-ops/nzhukov-ops/blob/main/README.ru.md#projects"><img src="https://img.shields.io/badge/%E2%AC%85%20ВСЕ%20РЕПО-10B981?style=for-the-badge" alt="Все репо" /></a>
 </p>
 
 </div>
@@ -50,7 +50,7 @@
 <a id="overview"></a>
 ## 💎 Обзор и измеримый эффект
 
-**Платформенный слой Kubernetes на AWS**, работающий поверх **[terraform-aws-iac](https://github.com/devops-uz-support/terraform-aws-iac/blob/main/README.ru.md)**. Сочетает отказоустойчивость, отсутствие статичных ключей и заметную экономию бюджета.
+**Платформенный слой Kubernetes на AWS**, работающий поверх **[terraform-aws-iac](https://github.com/nzhukov-ops/terraform-aws-iac/blob/main/README.ru.md)**. Сочетает отказоустойчивость, отсутствие статичных ключей и заметную экономию бюджета.
 
 | Направление | Результат |
 | :--- | :--- |
@@ -180,7 +180,7 @@ aws-eks-platform/
 <details>
 <summary><b>Можно ли закрыть EKS за Cloudflare Zero Trust вместо публичного ALB?</b></summary>
 
-Да — разверните **[cloudflare-zero-trust-edge](https://github.com/devops-uz-support/cloudflare-zero-trust-edge/blob/main/README.ru.md)** и переведите ingress во внутренний режим.
+Да — разверните **[cloudflare-zero-trust-edge](https://github.com/nzhukov-ops/cloudflare-zero-trust-edge/blob/main/README.ru.md)** и переведите ingress во внутренний режим.
 
 </details>
 
@@ -189,15 +189,15 @@ aws-eks-platform/
 <div align="center">
 
 <p>
-  <a href="https://github.com/devops-uz-support/devops-uz-support/blob/main/README.ru.md#track-a">🏠 <b>Назад к портфолио</b></a> &nbsp;·&nbsp;
-  <a href="https://github.com/devops-uz-support/terraform-aws-iac/blob/main/README.ru.md"><b>terraform-aws-iac</b></a> &nbsp;·&nbsp;
-  <a href="https://github.com/devops-uz-support/cloudflare-zero-trust-edge/blob/main/README.ru.md"><b>cloudflare-zero-trust-edge</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/nzhukov-ops/nzhukov-ops/blob/main/README.ru.md#track-a">🏠 <b>Назад к портфолио</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/nzhukov-ops/terraform-aws-iac/blob/main/README.ru.md"><b>terraform-aws-iac</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/nzhukov-ops/cloudflare-zero-trust-edge/blob/main/README.ru.md"><b>cloudflare-zero-trust-edge</b></a> &nbsp;·&nbsp;
   <a href="#deploy">запуск</a> &nbsp;·&nbsp;
   <a href="#security">безопасность</a> &nbsp;·&nbsp;
   <a href="#faq">faq</a>
 </p>
 
-<p><b>Автор и архитектор: <a href="https://devops-uz-support.github.io/ru/">Николай Жуков</a> (<a href="https://github.com/devops-uz-support">devops-uz-support</a>) — Senior DevOps Engineer &amp; Infrastructure Architect · Тема: cloud.</b></p>
+<p><b>Автор и архитектор: <a href="https://nzhukov-ops.github.io/ru/">Николай Жуков</a> (<a href="https://github.com/nzhukov-ops">devops-uz-support</a>) — Senior DevOps Engineer &amp; Infrastructure Architect · Тема: cloud.</b></p>
 
 <p><sub>#AWS &nbsp;·&nbsp; #EKS &nbsp;·&nbsp; #Karpenter &nbsp;·&nbsp; #FinOps &nbsp;·&nbsp; #PodIdentity &nbsp;·&nbsp; #WAFv2</sub></p>
 

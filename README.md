@@ -3,7 +3,7 @@
 </div>
 
 <div align="left">
-  ⬅️ Back to <a href="https://github.com/devops-uz-support#track-a"><b>DevOps Portfolio</b></a> &nbsp;·&nbsp; <b>Topic:</b> cloud &nbsp;·&nbsp; <a href="https://github.com/devops-uz-support/terraform-aws-iac"><b>terraform-aws-iac</b></a> &nbsp;·&nbsp; <a href="https://github.com/devops-uz-support/cloudflare-zero-trust-edge"><b>cloudflare-zero-trust-edge</b></a>
+  ⬅️ Back to <a href="https://github.com/nzhukov-ops#track-a"><b>DevOps Portfolio</b></a> &nbsp;·&nbsp; <b>Topic:</b> cloud &nbsp;·&nbsp; <a href="https://github.com/nzhukov-ops/terraform-aws-iac"><b>terraform-aws-iac</b></a> &nbsp;·&nbsp; <a href="https://github.com/nzhukov-ops/cloudflare-zero-trust-edge"><b>cloudflare-zero-trust-edge</b></a>
 </div>
 
 <div align="center">
@@ -22,7 +22,7 @@
 [![Keys](https://img.shields.io/badge/STATIC%20AWS%20KEYS-0-0EA5E9?style=for-the-badge)](#security)
 
 <p>
-  <a href="https://github.com/devops-uz-support/aws-eks-platform/actions/workflows/ci.yml"><img src="https://github.com/devops-uz-support/aws-eks-platform/actions/workflows/ci.yml/badge.svg" alt="Manifest &amp; IAM Validation" /></a>
+  <a href="https://github.com/nzhukov-ops/aws-eks-platform/actions/workflows/ci.yml"><img src="https://github.com/nzhukov-ops/aws-eks-platform/actions/workflows/ci.yml/badge.svg" alt="Manifest &amp; IAM Validation" /></a>
   &nbsp;·&nbsp;
   <img src="https://img.shields.io/badge/CHECKS-YAMLLINT%20%7C%20KUBECONFORM%20%7C%20JQ-10B981?style=flat-square" alt="Checks: yamllint, kubeconform, jq" />
 </p>
@@ -40,7 +40,7 @@
 <p>
   <a href="#deploy"><img src="https://img.shields.io/badge/%F0%9F%9A%80%20QUICK%20START-0066FF?style=for-the-badge" alt="Quick Start" /></a>
   <a href="finops/cost-optimization-guide.md"><img src="https://img.shields.io/badge/FINOPS%20GUIDE-181717?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="FinOps Guide" /></a>
-  <a href="https://github.com/devops-uz-support#projects"><img src="https://img.shields.io/badge/%E2%AC%85%20ALL%20REPOS-10B981?style=for-the-badge" alt="All Repos" /></a>
+  <a href="https://github.com/nzhukov-ops#projects"><img src="https://img.shields.io/badge/%E2%AC%85%20ALL%20REPOS-10B981?style=for-the-badge" alt="All Repos" /></a>
 </p>
 
 </div>
@@ -50,7 +50,7 @@
 <a id="overview"></a>
 ## 💎 Overview &amp; Measured Impact
 
-The **Kubernetes-side AWS platform layer** running on top of **[terraform-aws-iac](https://github.com/devops-uz-support/terraform-aws-iac)**. Balances high availability, zero static credentials, and aggressive FinOps savings.
+The **Kubernetes-side AWS platform layer** running on top of **[terraform-aws-iac](https://github.com/nzhukov-ops/terraform-aws-iac)**. Balances high availability, zero static credentials, and aggressive FinOps savings.
 
 | Area | Result |
 | :--- | :--- |
@@ -180,7 +180,7 @@ Avoids CRD ordering errors during cluster bootstrap and lets teams tune instance
 <details>
 <summary><b>Can EKS sit behind Cloudflare Zero Trust instead of public ALB?</b></summary>
 
-Yes — deploy **[cloudflare-zero-trust-edge](https://github.com/devops-uz-support/cloudflare-zero-trust-edge)** and switch ingress to internal-only.
+Yes — deploy **[cloudflare-zero-trust-edge](https://github.com/nzhukov-ops/cloudflare-zero-trust-edge)** and switch ingress to internal-only.
 
 </details>
 
@@ -189,15 +189,15 @@ Yes — deploy **[cloudflare-zero-trust-edge](https://github.com/devops-uz-suppo
 <div align="center">
 
 <p>
-  <a href="https://github.com/devops-uz-support#track-a">🏠 <b>Back to Portfolio</b></a> &nbsp;·&nbsp;
-  <a href="https://github.com/devops-uz-support/terraform-aws-iac"><b>terraform-aws-iac</b></a> &nbsp;·&nbsp;
-  <a href="https://github.com/devops-uz-support/cloudflare-zero-trust-edge"><b>cloudflare-zero-trust-edge</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/nzhukov-ops#track-a">🏠 <b>Back to Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/nzhukov-ops/terraform-aws-iac"><b>terraform-aws-iac</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/nzhukov-ops/cloudflare-zero-trust-edge"><b>cloudflare-zero-trust-edge</b></a> &nbsp;·&nbsp;
   <a href="#deploy">quick start</a> &nbsp;·&nbsp;
   <a href="#security">security</a> &nbsp;·&nbsp;
   <a href="#faq">faq</a>
 </p>
 
-<p><b>Maintained by <a href="https://devops-uz-support.github.io">Nick Zhukov</a> (<a href="https://github.com/devops-uz-support">devops-uz-support</a>) — Senior DevOps Engineer &amp; Infrastructure Architect · Topic: cloud.</b></p>
+<p><b>Maintained by <a href="https://nzhukov-ops.github.io">Nick Zhukov</a> (<a href="https://github.com/nzhukov-ops">devops-uz-support</a>) — Senior DevOps Engineer &amp; Infrastructure Architect · Topic: cloud.</b></p>
 
 <p><sub>#AWS &nbsp;·&nbsp; #EKS &nbsp;·&nbsp; #Karpenter &nbsp;·&nbsp; #FinOps &nbsp;·&nbsp; #PodIdentity &nbsp;·&nbsp; #WAFv2</sub></p>
 
