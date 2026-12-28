@@ -22,6 +22,12 @@
 [![Keys](https://img.shields.io/badge/STATIC%20AWS%20KEYS-0-0EA5E9?style=for-the-badge)](#security)
 
 <p>
+  <a href="https://github.com/devops-uz-support/aws-eks-platform/actions/workflows/ci.yml"><img src="https://github.com/devops-uz-support/aws-eks-platform/actions/workflows/ci.yml/badge.svg" alt="Manifest &amp; IAM Validation" /></a>
+  &nbsp;·&nbsp;
+  <img src="https://img.shields.io/badge/CHECKS-YAMLLINT%20%7C%20KUBECONFORM%20%7C%20JQ-10B981?style=flat-square" alt="Checks: yamllint, kubeconform, jq" />
+</p>
+
+<p>
   <a href="#overview">💎 <b>Overview</b></a> &nbsp;·&nbsp;
   <a href="#features">✨ <b>Features</b></a> &nbsp;·&nbsp;
   <a href="#how-it-works">⚡ <b>How It Works</b></a> &nbsp;·&nbsp;
@@ -191,7 +197,7 @@ Yes — deploy **[cloudflare-zero-trust-edge](https://github.com/devops-uz-suppo
   <a href="#faq">faq</a>
 </p>
 
-<p><b>Part of the <a href="https://github.com/devops-uz-support">DevOps Portfolio</a> — Topic: cloud.</b></p>
+<p><b>Maintained by <a href="https://devops-uz-support.github.io">Nick Zhukov</a> (<a href="https://github.com/devops-uz-support">devops-uz-support</a>) — Senior DevOps Engineer &amp; Infrastructure Architect · Topic: cloud.</b></p>
 
 <p><sub>#AWS &nbsp;·&nbsp; #EKS &nbsp;·&nbsp; #Karpenter &nbsp;·&nbsp; #FinOps &nbsp;·&nbsp; #PodIdentity &nbsp;·&nbsp; #WAFv2</sub></p>
 

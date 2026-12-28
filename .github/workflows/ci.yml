@@ -1,0 +1,41 @@
+name: Manifest & IAM Validation
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  KUBECONFORM_VERSION: "v0.6.7"
+
+jobs:
+  validate:
+    name: YAML, Kubeconform & IAM JSON
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install yamllint
+        run: pip install yamllint
+
+      - name: Run yamllint
+        run: yamllint -c .yamllint.yml manifests/
+
+      - name: Install kubeconform
+        run: |
+          curl -sSL "https://github.com/yannh/kubeconform/releases/download/${KUBECONFORM_VERSION}/kubeconform-linux-amd64.tar.gz" | tar -xz -C /usr/local/bin kubeconform
+
+      - name: Run kubeconform
+        run: kubeconform -strict -ignore-missing-schemas -summary manifests/
+
+      - name: Validate IAM JSON Policies
+        run: |
+          set -euo pipefail
+          for f in iam/*.json; do
+            echo "Checking $f"
+            jq empty "$f"
+          done

@@ -22,6 +22,12 @@
 [![Keys](https://img.shields.io/badge/СТАТИЧНЫЕ%20КЛЮЧИ-0-0EA5E9?style=for-the-badge)](#security)
 
 <p>
+  <a href="https://github.com/devops-uz-support/aws-eks-platform/actions/workflows/ci.yml"><img src="https://github.com/devops-uz-support/aws-eks-platform/actions/workflows/ci.yml/badge.svg" alt="Manifest &amp; IAM Validation" /></a>
+  &nbsp;·&nbsp;
+  <img src="https://img.shields.io/badge/CHECKS-YAMLLINT%20%7C%20KUBECONFORM%20%7C%20JQ-10B981?style=flat-square" alt="Проверки: yamllint, kubeconform, jq" />
+</p>
+
+<p>
   <a href="#overview">💎 <b>Обзор</b></a> &nbsp;·&nbsp;
   <a href="#features">✨ <b>Возможности</b></a> &nbsp;·&nbsp;
   <a href="#how-it-works">⚡ <b>Как работает</b></a> &nbsp;·&nbsp;
@@ -191,7 +197,7 @@ aws-eks-platform/
   <a href="#faq">faq</a>
 </p>
 
-<p><b>Часть <a href="https://github.com/devops-uz-support/devops-uz-support/blob/main/README.ru.md">DevOps-портфолио</a> — Тег: cloud.</b></p>
+<p><b>Автор и архитектор: <a href="https://devops-uz-support.github.io/ru/">Николай Жуков</a> (<a href="https://github.com/devops-uz-support">devops-uz-support</a>) — Senior DevOps Engineer &amp; Infrastructure Architect · Тема: cloud.</b></p>
 
 <p><sub>#AWS &nbsp;·&nbsp; #EKS &nbsp;·&nbsp; #Karpenter &nbsp;·&nbsp; #FinOps &nbsp;·&nbsp; #PodIdentity &nbsp;·&nbsp; #WAFv2</sub></p>
 
